@@ -18,7 +18,7 @@ To perform basic Git operations.
 
 Name: Your Actual Name
 
-Register Number: URK24CS1244
+Register Number: URK24CS1185
 
 
 
@@ -45,4 +45,20 @@ Register Number: URK24CS1244
 \## Result
 
 Git operations were successfully performed.
+
+
+
+\## Feature Update
+
+
+
+This content was added using a separate Git branch.
+
+
+
+Branch Name: feature-update
+
+
+
+Purpose: To demonstrate Git branching.
 
